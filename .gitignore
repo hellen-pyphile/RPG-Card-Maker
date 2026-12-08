@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (pipeline em build_data/)
+node_modules/
+
+# Fichas criadas pelo usuário (dados pessoais; classes.json e archetypes.json são versionados)
+data/characters.json
+data/characters.json.tmp
+
+# Editores / sistema
+.idea/
+.vscode/
+.DS_Store
